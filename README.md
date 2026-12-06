@@ -6,7 +6,9 @@ Programa en C que predice el **riesgo de burnout** (agotamiento) de estudiantes 
 - Eddy Quinto
 - Guillermo Laorden
 - Minerva Maldonado
-
+  
+## Presentación
+[Ver presentación en Canva](https://canva.link/2v38bfoi1zgl4xr)
 
 ## Dataset
 - **Fichero:** `dataset.csv` — impacto de la IA en los estudiantes (50.000 estudiantes, 16 columnas).
